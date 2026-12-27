@@ -1,0 +1,555 @@
+
+
+      Fitted Normal Distribution for price
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        11013.72
+Std Dev     Sigma     7807.654
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.08499955   Pr > D         0.089
+Cramer-von Mises    W-Sq     0.1237489   Pr > W-Sq      0.054
+Anderson-Darling    A-Sq     1.1688855   Pr > A-Sq     <0.005
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0    300.00000  -7149.60448
+     5.0    600.00000  -1828.73290
+    10.0    600.00000   1007.80404
+    25.0   4871.00000   5747.53291
+    50.0   9862.00000  11013.71579
+    75.0  15896.00000  16279.89867
+    90.0  24009.00000  21019.62754
+    95.0  25367.00000  23856.16448
+    99.0  29680.00000  29177.03605
+
+
+
+
+      Fitted Normal Distribution for year
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        2004.895
+Std Dev     Sigma     9.055942
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D        0.1267532   Pr > D        <0.010
+Cramer-von Mises    W-Sq    0.12326914   Pr > W-Sq      0.055
+Anderson-Darling    A-Sq     1.4310514   Pr > A-Sq     <0.005
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0   1950.00000   1983.82747
+     5.0   1995.00000   1989.99904
+    10.0   1996.00000   1993.28908
+    25.0   1999.00000   1998.78660
+    50.0   2005.00000   2004.89474
+    75.0   2011.00000   2011.00288
+    90.0   2015.00000   2016.50039
+    95.0   2018.00000   2019.79044
+    99.0   2019.00000   2025.96201
+
+
+
+
+      Fitted Normal Distribution for odometer
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        163060.7
+Std Dev     Sigma     85482.45
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.06829623   Pr > D        >0.150
+Cramer-von Mises    W-Sq    0.06726858   Pr > W-Sq     >0.250
+Anderson-Darling    A-Sq    0.61816396   Pr > A-Sq      0.105
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0   6330.00000 -35801.22172
+     5.0  25951.00000  22454.57825
+    10.0  36763.00000  53510.52965
+    25.0  97506.00000 105403.66276
+    50.0  162576.00000 163060.70115
+    75.0  235625.00000 220717.73954
+    90.0  265335.00000 272610.87265
+    95.0  271920.00000 303666.82405
+    99.0  450000.00000 361922.62402
+
+                                                 Distribution Analysis             07:29 Sunday, December 27, 2026     2
+
+                                                   The FREQ Procedure
+
+                                       condition            Frequency     Percent
+                                       ------------------------------------------
+                                       Empty Records               4        4.40
+                                       Non Empty Records          87       95.60
+
+                                       cylinders            Frequency     Percent
+                                       ------------------------------------------
+                                       Non Empty Records          91      100.00
+
+                                       fuel                 Frequency     Percent
+                                       ------------------------------------------
+                                       Empty Records               4        4.40
+                                       Non Empty Records          87       95.60
+
+                                       title_status         Frequency     Percent
+                                       ------------------------------------------
+                                       Non Empty Records          91      100.00
+
+                                       transmission         Frequency     Percent
+                                       ------------------------------------------
+                                       Non Empty Records          91      100.00
+
+                                       drive                Frequency     Percent
+                                       ------------------------------------------
+                                       Empty Records               3        3.30
+                                       Non Empty Records          88       96.70
+
+                                       type                 Frequency     Percent
+                                       ------------------------------------------
+                                       Empty Records               3        3.30
+                                       Non Empty Records          88       96.70
+
+                                       paint_color          Frequency     Percent
+                                       ------------------------------------------
+                                       Empty Records               5        5.49
+                                       Non Empty Records          86       94.51
+
+                                       price                Frequency     Percent
+                                       ------------------------------------------
+                                       Non Empty Records          91      100.00
+
+                                       year                 Frequency     Percent
+                                       ------------------------------------------
+                                       Non Empty Records          91      100.00
+
+                                       odometer             Frequency     Percent
+                                       ------------------------------------------
+                                       Empty Records               8        8.79
+                                       Non Empty Records          83       91.21
+                                                 Distribution Analysis             07:29 Sunday, December 27, 2026     3
+
+                                                   The FREQ Procedure
+
+                                       condition            Frequency     Percent
+                                       ------------------------------------------
+                                       Non Empty Records          82      100.00
+
+                                       cylinders            Frequency     Percent
+                                       ------------------------------------------
+                                       Non Empty Records          82      100.00
+
+                                       fuel                 Frequency     Percent
+                                       ------------------------------------------
+                                       Empty Records               4        4.88
+                                       Non Empty Records          78       95.12
+
+                                       title_status         Frequency     Percent
+                                       ------------------------------------------
+                                       Non Empty Records          82      100.00
+
+                                       transmission         Frequency     Percent
+                                       ------------------------------------------
+                                       Non Empty Records          82      100.00
+
+                                       drive                Frequency     Percent
+                                       ------------------------------------------
+                                       Empty Records               3        3.66
+                                       Non Empty Records          79       96.34
+
+                                       type                 Frequency     Percent
+                                       ------------------------------------------
+                                       Empty Records               3        3.66
+                                       Non Empty Records          79       96.34
+
+                                       paint_color          Frequency     Percent
+                                       ------------------------------------------
+                                       Non Empty Records          82      100.00
+
+                                       price                Frequency     Percent
+                                       ------------------------------------------
+                                       Non Empty Records          82      100.00
+
+                                       year                 Frequency     Percent
+                                       ------------------------------------------
+                                       Non Empty Records          82      100.00
+
+                                       odometer             Frequency     Percent
+                                       ------------------------------------------
+                                       Empty Records               8        9.76
+                                       Non Empty Records          74       90.24
+                                                 Distribution Analysis             07:29 Sunday, December 27, 2026     4
+
+                                                   The FREQ Procedure
+
+                                                                 Cumulative    Cumulative
+                               drive    Frequency     Percent     Frequency      Percent
+                               ----------------------------------------------------------
+                                               3        3.66             3         3.66
+                               4wd            28       34.15            31        37.80
+                               fwd            30       36.59            61        74.39
+                               rwd            21       25.61            82       100.00
+
+                                                                Cumulative    Cumulative
+                               fuel    Frequency     Percent     Frequency      Percent
+                               ---------------------------------------------------------
+                                              4        4.88             4         4.88
+                               die           14       17.07            18        21.95
+                               ele            7        8.54            25        30.49
+                               gas           35       42.68            60        73.17
+                               hyb            9       10.98            69        84.15
+                               oth           13       15.85            82       100.00
+
+                                                                    Cumulative    Cumulative
+                           transmission    Frequency     Percent     Frequency      Percent
+                           -----------------------------------------------------------------
+                           automatic             40       48.78            40        48.78
+                           manual                18       21.95            58        70.73
+                           other                 24       29.27            82       100.00
+
+                                                                   Cumulative    Cumulative
+                             type         Frequency     Percent     Frequency      Percent
+                             --------------------------------------------------------------
+                                                 3        3.66             3         3.66
+                             SUV                13       15.85            16        19.51
+                             coupe              18       21.95            34        41.46
+                             hatchback          16       19.51            50        60.98
+                             pickup             11       13.41            61        74.39
+                             sedan               7        8.54            68        82.93
+                             truck              14       17.07            82       100.00
+                                                 Distribution Analysis             07:29 Sunday, December 27, 2026     5
+
+                                                   The CORR Procedure
+
+                                       3  Variables:  price    year     odometer
+
+
+                                                   Simple Statistics
+
+                  Variable         N          Mean      Std Dev         Sum     Minimum       Maximum
+
+                  price           82   10604.36585   7628.42287      869558   600.00000   29680.00000
+                  year            82    2005.02439      6.88347      164412  1995.00000    2019.00000
+                  odometer        82  165539.79268  72003.62618    13574263  6330.00000  276999.00000
+
+
+                                        Pearson Correlation Coefficients, N = 82
+                                              Prob > |r| under H0: Rho=0
+
+                                                    price          year      odometer
+
+                                   price          1.00000       0.74858      -0.76243
+                                                                 <.0001        <.0001
+
+                                   year           0.74858       1.00000      -0.92044
+                                                   <.0001                      <.0001
+
+                                   odometer      -0.76243      -0.92044       1.00000
+                                                   <.0001        <.0001
+                                                 Distribution Analysis             07:29 Sunday, December 27, 2026     6
+
+                                                 The CONTENTS Procedure
+
+                         Data Set Name        WORK.CARS              Observations          82
+                         Member Type          DATA                   Variables             11
+                         Engine               PARQUET                Indexes               0
+                         Created              12/27/2026 07:29:37    Observation Length    344
+                         Last Modified        12/27/2026 07:29:37    Deleted Observations  0
+                         Protection                                  Compressed            NO
+                         Data Set Type                               Sorted                NO
+                         Label
+                         Encoding             utf-8  Unicode (UTF-8)
+
+
+                                           Engine/Host Dependent Information
+
+Data Set Page Size  32768
+Max Obs per Page    95
+Filename            /tmp/work/r_b09c2a95c3784174b8f3cb054a6e66a7/work/e8d26ffd-4022-4cc2-8618-56401a9136e6/cars.parquet
+Release Created     1.5.149
+Host Created        LINUX
+Inode Number        3704762
+Access Permission   rw-r--r--
+File Size (bytes)   8859
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                            #    Variable        Type    Len
+
+                                            3    condition       Char     40
+                                            4    cylinders       Char     40
+                                            9    drive           Char     40
+                                            5    fuel            Char     40
+                                            6    odometer        Num       8
+                                           11    paint_color     Char     40
+                                            1    price           Num       8
+                                            7    title_status    Char     40
+                                            8    transmission    Char     40
+                                           10    type            Char     40
+                                            2    year            Num       8
+
+                                                     Top 10 Records                07:29 Sunday, December 27, 2026     7
+
+                                                                    title_                                    paint_
+   Obs   price   year   condition    cylinders    fuel   odometer   status    transmission   drive   type     color
+
+     1    9790   2005   fair        8 cylinders   hyb     161608    clean      manual         rwd    sedan    red
+     2     600   2001   salvage     4 cylinders   gas     203780    salvage    other          4wd    pickup   white
+     3   11659   2002   new         4 cylinders   gas     184655    clean      automatic      fwd    coupe    black
+     4   13495   2012   salvage     8 cylinders   gas      66901    salvage    automatic      fwd    sedan    red
+     5    7464   2006   good        6 cylinders   gas     160397    clean      manual         rwd    coupe    silver
+     6   26611   2018   excellent   8 cylinders   hyb      17469    rebuilt    automatic      fwd    SUV      blue
+     7    1400   2008   salvage     4 cylinders   oth     133789    clean      manual         rwd    truck    red
+     8   15530   2004   new         3 cylinders   ele     172806    clean      automatic      fwd    truck    black
+     9    9810   2014   salvage     3 cylinders   gas     165540    lien       automatic      fwd    coupe    blue
+    10     600   1997   fair        3 cylinders   gas     243135    rebuilt    manual         rwd    coupe    silver
+
+                                                     Top 10 Records                07:29 Sunday, December 27, 2026     8
+
+                                                   The FREQ Procedure
+
+                                                                   Cumulative    Cumulative
+                             condition    Frequency     Percent     Frequency      Percent
+                             --------------------------------------------------------------
+                             excellent          12       14.63            12        14.63
+                             fair               20       24.39            32        39.02
+                             good               10       12.20            42        51.22
+                             like new           12       14.63            54        65.85
+                             new                11       13.41            65        79.27
+                             salvage            17       20.73            82       100.00
+
+                                                                    Cumulative    Cumulative
+                            cylinders      Frequency     Percent     Frequency      Percent
+                            ----------------------------------------------------------------
+                            3 cylinders          14       17.07            14        17.07
+                            4 cylinders          20       24.39            34        41.46
+                            5 cylinders          11       13.41            45        54.88
+                            6 cylinders          15       18.29            60        73.17
+                            8 cylinders          22       26.83            82       100.00
+                                                     Top 10 Records                07:29 Sunday, December 27, 2026     9
+
+                                                   The FREQ Procedure
+
+                                                                  Cumulative    Cumulative
+                             fuel        Frequency     Percent     Frequency      Percent
+                             -------------------------------------------------------------
+                             diesel            14       17.07            14        17.07
+                             electric           7        8.54            21        25.61
+                             gas               39       47.56            60        73.17
+                             hybrid             9       10.98            69        84.15
+                             others            13       15.85            82       100.00
+                                                     Top 10 Records                07:29 Sunday, December 27, 2026    10
+
+                                                 The CONTENTS Procedure
+
+                                              Variables in Creation Order
+
+                          #    Variable                  Type    Len    Label
+
+                          1    Intercept                 Num       8    Intercept
+                          2    condition_2               Num       8    condition 2
+                          3    condition_3               Num       8    condition 3
+                          4    condition_4               Num       8    condition 4
+                          5    condition_5               Num       8    condition 5
+                          6    condition_6               Num       8    condition 6
+                          7    cylinders_2               Num       8    cylinders 2
+                          8    cylinders_3               Num       8    cylinders 3
+                          9    cylinders_4               Num       8    cylinders 4
+                         10    cylinders_5               Num       8    cylinders 5
+                         11    drive_4wd                 Num       8    drive 4wd
+                         12    drive_fwd                 Num       8    drive fwd
+                         13    fuel_diesel               Num       8    fuel diesel
+                         14    fuel_electric             Num       8    fuel electric
+                         15    fuel_gas                  Num       8    fuel gas
+                         16    fuel_hybrid               Num       8    fuel hybrid
+                         17    paint_color_black         Num       8    paint_color black
+                         18    paint_color_blue          Num       8    paint_color blue
+                         19    paint_color_grey          Num       8    paint_color grey
+                         20    paint_color_red           Num       8    paint_color red
+                         21    paint_color_silver        Num       8    paint_color silver
+                         22    title_status_clean        Num       8    title_status clean
+                         23    title_status_lien         Num       8    title_status lien
+                         24    title_status_rebuilt      Num       8    title_status rebuilt
+                         25    transmission_automatic    Num       8    transmission automatic
+                         26    transmission_manual       Num       8    transmission manual
+                         27    type_SUV                  Num       8    type SUV
+                         28    type_coupe                Num       8    type coupe
+                         29    type_hatchback            Num       8    type hatchback
+                         30    type_pickup               Num       8    type pickup
+                         31    type_sedan                Num       8    type sedan
+                         32    age                       Num       8    age
+                         33    odometer                  Num       8    odometer
+                         34    logprice                  Num       8    logprice
+
+                                                     Top 10 Records                07:29 Sunday, December 27, 2026    11
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: logprice                                              
+
+                                         Number of Observations Read        45
+                                         Number of Observations Used        45
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                  32  54.85217   1.71413      4.26    0.0053
+                           Error                  12   4.83415   0.40285                    
+                           Corrected Total        44  59.68632                              
+
+                               Root MSE             0.63470    R-Square            0.9190
+                               Dependent Mean       8.89800    Adj R-Sq            0.7030
+                               Coeff Var            7.13308
+
+                                                  Parameter Estimates                                       
+
+                                                                     Parameter  Standard                    
+           Variable                Label                         DF   Estimate     Error   t Value  Pr > |t|
+           ----------------------  ----------------------  --------  ---------  --------  --------  --------
+           Intercept               Intercept                      1    7.16557   0.43008     16.66    <.0001
+           condition_2             condition 2                    1    0.52387   0.39198      1.34    0.2062
+           condition_3             condition 3                    1    0.06907   0.61841      0.11    0.9129
+           condition_4             condition 4                    1    1.26735   0.85973      1.47    0.1662
+           condition_5             condition 5                    1   -0.54973   0.65666     -0.84    0.4189
+           condition_6             condition 6                    1    0.38366   0.65487      0.59    0.5688
+           cylinders_2             cylinders 2                    1    0.64776   0.36670      1.77    0.1027
+           cylinders_3             cylinders 3                    1    0.76092   0.55832      1.36    0.1979
+           cylinders_4             cylinders 4                    1   -0.42922   0.56219     -0.76    0.4599
+           cylinders_5             cylinders 5                    1   -0.71948   0.69522     -1.03    0.3211
+           drive_4wd               drive 4wd                      1    0.68968   0.34204      2.02    0.0667
+           drive_fwd               drive fwd                      1   -0.41713   0.22951     -1.82    0.0942
+           fuel_diesel             fuel diesel                    1   -0.50135   0.39844     -1.26    0.2322
+           fuel_electric           fuel electric                  1    0.05194   0.35279      0.15    0.8854
+           fuel_gas                fuel gas                       1    0.40002   0.21861      1.83    0.0922
+           fuel_hybrid             fuel hybrid                    1    0.62405   0.43687      1.43    0.1787
+           paint_color_black       paint_color black              1    0.43247   0.31609      1.37    0.1963
+           paint_color_blue        paint_color blue               1    0.24321   0.29136      0.83    0.4202
+           paint_color_grey        paint_color grey               1    0.34652   0.34971      0.99    0.3413
+           paint_color_red         paint_color red                1   -0.62008   0.40960     -1.51    0.1559
+           paint_color_silver      paint_color silver             1   -0.58959   0.33680     -1.75    0.1055
+           title_status_clean      title_status clean             1   -0.13914   0.26732     -0.52    0.6122
+           title_status_lien       title_status lien              1    0.38895   0.31333      1.24    0.2382
+           title_status_rebuilt    title_status rebuilt           1   -0.76455   0.41109     -1.86    0.0876
+           transmission_automatic  transmission automatic         1   -0.07275   0.18696     -0.39    0.7040
+           transmission_manual     transmission manual            1    0.44026   0.32935      1.34    0.2061
+           type_SUV                type SUV                       1    0.38082   0.39205      0.97    0.3505
+           type_coupe              type coupe                     1    0.19568   0.31048      0.63    0.5403
+           type_hatchback          type hatchback                 1   -0.49186   0.33104     -1.49    0.1631
+           type_pickup             type pickup                    1   -1.78820   0.69997     -2.55    0.0252
+           type_sedan              type sedan                     1    1.17191   0.46639      2.51    0.0273
+           age                     age                            1   -0.78323   0.35043     -2.24    0.0452
+           odometer                odometer                       1    0.14833   0.34971      0.42    0.6790
+
+                                               Test for multicollinearity          07:29 Sunday, December 27, 2026    12
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: logprice                                              
+
+                                         Number of Observations Read        45
+                                         Number of Observations Used        45
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                  32  54.85217   1.71413      4.26    0.0053
+                           Error                  12   4.83415   0.40285                    
+                           Corrected Total        44  59.68632                              
+
+                               Root MSE             0.63470    R-Square            0.9190
+                               Dependent Mean       8.89800    Adj R-Sq            0.7030
+                               Coeff Var            7.13308
+
+                                                  Parameter Estimates                                             
+
+                                                                Parameter  Standard                       Variance
+      Variable                Label                         DF   Estimate     Error   t Value  Pr > |t|  Inflation
+      ----------------------  ----------------------  --------  ---------  --------  --------  --------  ---------
+      Intercept               Intercept                      1    7.16557   0.43008     16.66    <.0001          0
+      condition_2             condition 2                    1    0.52387   0.39198      1.34    0.2062    2.96650
+      condition_3             condition 3                    1    0.06907   0.61841      0.11    0.9129   10.63259
+      condition_4             condition 4                    1    1.26735   0.85973      1.47    0.1662   20.38637
+      condition_5             condition 5                    1   -0.54973   0.65666     -0.84    0.4189    9.41944
+      condition_6             condition 6                    1    0.38366   0.65487      0.59    0.5688    5.53572
+      cylinders_2             cylinders 2                    1    0.64776   0.36670      1.77    0.1027    2.59622
+      cylinders_3             cylinders 3                    1    0.76092   0.55832      1.36    0.1979    8.70082
+      cylinders_4             cylinders 4                    1   -0.42922   0.56219     -0.76    0.4599    8.08975
+      cylinders_5             cylinders 5                    1   -0.71948   0.69522     -1.03    0.3211    7.09213
+      drive_4wd               drive 4wd                      1    0.68968   0.34204      2.02    0.0667    7.52478
+      drive_fwd               drive fwd                      1   -0.41713   0.22951     -1.82    0.0942    4.24224
+      fuel_diesel             fuel diesel                    1   -0.50135   0.39844     -1.26    0.2322    5.48208
+      fuel_electric           fuel electric                  1    0.05194   0.35279      0.15    0.8854    3.95463
+      fuel_gas                fuel gas                       1    0.40002   0.21861      1.83    0.0922    2.88401
+      fuel_hybrid             fuel hybrid                    1    0.62405   0.43687      1.43    0.1787    7.09615
+      paint_color_black       paint_color black              1    0.43247   0.31609      1.37    0.1963    3.71475
+      paint_color_blue        paint_color blue               1    0.24321   0.29136      0.83    0.4202    3.15617
+      paint_color_grey        paint_color grey               1    0.34652   0.34971      0.99    0.3413    3.93983
+      paint_color_red         paint_color red                1   -0.62008   0.40960     -1.51    0.1559    5.83048
+      paint_color_silver      paint_color silver             1   -0.58959   0.33680     -1.75    0.1055    4.48026
+      title_status_clean      title_status clean             1   -0.13914   0.26732     -0.52    0.6122    4.71458
+      title_status_lien       title_status lien              1    0.38895   0.31333      1.24    0.2382    3.89931
+      title_status_rebuilt    title_status rebuilt           1   -0.76455   0.41109     -1.86    0.0876    4.88478
+      transmission_automatic  transmission automatic         1   -0.07275   0.18696     -0.39    0.7040    2.97713
+      transmission_manual     transmission manual            1    0.44026   0.32935      1.34    0.2061    5.50482
+      type_SUV                type SUV                       1    0.38082   0.39205      0.97    0.3505    6.73210
+      type_coupe              type coupe                     1    0.19568   0.31048      0.63    0.5403    5.26429
+      type_hatchback          type hatchback                 1   -0.49186   0.33104     -1.49    0.1631    5.11426
+      type_pickup             type pickup                    1   -1.78820   0.69997     -2.55    0.0252   16.91916
+      type_sedan              type sedan                     1    1.17191   0.46639      2.51    0.0273    7.51127
+      age                     age                            1   -0.78323   0.35043     -2.24    0.0452   15.73378
+      odometer                odometer                       1    0.14833   0.34971      0.42    0.6790   15.16199
+
+                                               Test for Homoscedasticity           07:29 Sunday, December 27, 2026    13
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: logprice                                              
+
+                                     Test of First and Second Moment Specification
+
+                                           DF  Chi-Square  Pr > ChiSq
+                                     --------  ----------  ----------
+                                           44       45.00      0.4298
+
+                                               Test for Autocorrelation            07:29 Sunday, December 27, 2026    14
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: logprice                                              
+
+                                   
+                                          -------------------------  --------
+                                          Durbin-Watson D               1.653
+                                          Number of Observations           45
+                                          1st Order Autocorrelation     0.171
+
