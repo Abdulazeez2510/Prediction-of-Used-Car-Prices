@@ -1,0 +1,474 @@
+
+
+      Fitted Normal Distribution for price
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        11013.72
+Std Dev     Sigma     7807.654
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.08499955   Pr > D         0.089
+Cramer-von Mises    W-Sq     0.1237489   Pr > W-Sq      0.054
+Anderson-Darling    A-Sq     1.1688855   Pr > A-Sq     <0.005
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0    300.00000  -7149.60448
+     5.0    600.00000  -1828.73290
+    10.0    600.00000   1007.80404
+    25.0   4871.00000   5747.53291
+    50.0   9862.00000  11013.71579
+    75.0  15896.00000  16279.89867
+    90.0  24009.00000  21019.62754
+    95.0  25367.00000  23856.16448
+    99.0  29680.00000  29177.03605
+
+
+
+
+      Fitted Normal Distribution for year
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        2004.895
+Std Dev     Sigma     9.055942
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D        0.1267532   Pr > D        <0.010
+Cramer-von Mises    W-Sq    0.12326914   Pr > W-Sq      0.055
+Anderson-Darling    A-Sq     1.4310514   Pr > A-Sq     <0.005
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0   1950.00000   1983.82747
+     5.0   1995.00000   1989.99904
+    10.0   1996.00000   1993.28908
+    25.0   1999.00000   1998.78660
+    50.0   2005.00000   2004.89474
+    75.0   2011.00000   2011.00288
+    90.0   2015.00000   2016.50039
+    95.0   2018.00000   2019.79044
+    99.0   2019.00000   2025.96201
+
+
+
+
+      Fitted Normal Distribution for odometer
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        163060.7
+Std Dev     Sigma     85482.45
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.06829623   Pr > D        >0.150
+Cramer-von Mises    W-Sq    0.06726858   Pr > W-Sq     >0.250
+Anderson-Darling    A-Sq    0.61816396   Pr > A-Sq      0.105
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0   6330.00000 -35801.22172
+     5.0  25951.00000  22454.57825
+    10.0  36763.00000  53510.52965
+    25.0  97506.00000 105403.66276
+    50.0  162576.00000 163060.70115
+    75.0  235625.00000 220717.73954
+    90.0  265335.00000 272610.87265
+    95.0  271920.00000 303666.82405
+    99.0  450000.00000 361922.62402
+
+                                                 Distribution Analysis             07:29 Sunday, December 27, 2026     2
+
+                                                   The FREQ Procedure
+
+                                       condition            Frequency     Percent
+                                       ------------------------------------------
+                                       Empty Records               4        4.40
+                                       Non Empty Records          87       95.60
+
+                                       cylinders            Frequency     Percent
+                                       ------------------------------------------
+                                       Non Empty Records          91      100.00
+
+                                       fuel                 Frequency     Percent
+                                       ------------------------------------------
+                                       Empty Records               4        4.40
+                                       Non Empty Records          87       95.60
+
+                                       title_status         Frequency     Percent
+                                       ------------------------------------------
+                                       Non Empty Records          91      100.00
+
+                                       transmission         Frequency     Percent
+                                       ------------------------------------------
+                                       Non Empty Records          91      100.00
+
+                                       drive                Frequency     Percent
+                                       ------------------------------------------
+                                       Empty Records               3        3.30
+                                       Non Empty Records          88       96.70
+
+                                       type                 Frequency     Percent
+                                       ------------------------------------------
+                                       Empty Records               3        3.30
+                                       Non Empty Records          88       96.70
+
+                                       paint_color          Frequency     Percent
+                                       ------------------------------------------
+                                       Empty Records               5        5.49
+                                       Non Empty Records          86       94.51
+
+                                       price                Frequency     Percent
+                                       ------------------------------------------
+                                       Non Empty Records          91      100.00
+
+                                       year                 Frequency     Percent
+                                       ------------------------------------------
+                                       Non Empty Records          91      100.00
+
+                                       odometer             Frequency     Percent
+                                       ------------------------------------------
+                                       Empty Records               8        8.79
+                                       Non Empty Records          83       91.21
+                                                 Distribution Analysis             07:29 Sunday, December 27, 2026     3
+
+                                                   The FREQ Procedure
+
+                                       condition            Frequency     Percent
+                                       ------------------------------------------
+                                       Non Empty Records          82      100.00
+
+                                       cylinders            Frequency     Percent
+                                       ------------------------------------------
+                                       Non Empty Records          82      100.00
+
+                                       fuel                 Frequency     Percent
+                                       ------------------------------------------
+                                       Empty Records               4        4.88
+                                       Non Empty Records          78       95.12
+
+                                       title_status         Frequency     Percent
+                                       ------------------------------------------
+                                       Non Empty Records          82      100.00
+
+                                       transmission         Frequency     Percent
+                                       ------------------------------------------
+                                       Non Empty Records          82      100.00
+
+                                       drive                Frequency     Percent
+                                       ------------------------------------------
+                                       Empty Records               3        3.66
+                                       Non Empty Records          79       96.34
+
+                                       type                 Frequency     Percent
+                                       ------------------------------------------
+                                       Empty Records               3        3.66
+                                       Non Empty Records          79       96.34
+
+                                       paint_color          Frequency     Percent
+                                       ------------------------------------------
+                                       Non Empty Records          82      100.00
+
+                                       price                Frequency     Percent
+                                       ------------------------------------------
+                                       Non Empty Records          82      100.00
+
+                                       year                 Frequency     Percent
+                                       ------------------------------------------
+                                       Non Empty Records          82      100.00
+
+                                       odometer             Frequency     Percent
+                                       ------------------------------------------
+                                       Empty Records               8        9.76
+                                       Non Empty Records          74       90.24
+                                                 Distribution Analysis             07:29 Sunday, December 27, 2026     4
+
+                                                   The FREQ Procedure
+
+                                                                 Cumulative    Cumulative
+                               drive    Frequency     Percent     Frequency      Percent
+                               ----------------------------------------------------------
+                                               3        3.66             3         3.66
+                               4wd            28       34.15            31        37.80
+                               fwd            30       36.59            61        74.39
+                               rwd            21       25.61            82       100.00
+
+                                                                Cumulative    Cumulative
+                               fuel    Frequency     Percent     Frequency      Percent
+                               ---------------------------------------------------------
+                                              4        4.88             4         4.88
+                               die           14       17.07            18        21.95
+                               ele            7        8.54            25        30.49
+                               gas           35       42.68            60        73.17
+                               hyb            9       10.98            69        84.15
+                               oth           13       15.85            82       100.00
+
+                                                                    Cumulative    Cumulative
+                           transmission    Frequency     Percent     Frequency      Percent
+                           -----------------------------------------------------------------
+                           automatic             40       48.78            40        48.78
+                           manual                18       21.95            58        70.73
+                           other                 24       29.27            82       100.00
+
+                                                                   Cumulative    Cumulative
+                             type         Frequency     Percent     Frequency      Percent
+                             --------------------------------------------------------------
+                                                 3        3.66             3         3.66
+                             SUV                13       15.85            16        19.51
+                             coupe              18       21.95            34        41.46
+                             hatchback          16       19.51            50        60.98
+                             pickup             11       13.41            61        74.39
+                             sedan               7        8.54            68        82.93
+                             truck              14       17.07            82       100.00
+                                                 Distribution Analysis             07:29 Sunday, December 27, 2026     5
+
+                                                   The CORR Procedure
+
+                                       3  Variables:  price    year     odometer
+
+
+                                                   Simple Statistics
+
+                  Variable         N          Mean      Std Dev         Sum     Minimum       Maximum
+
+                  price           82   10604.36585   7628.42287      869558   600.00000   29680.00000
+                  year            82    2005.02439      6.88347      164412  1995.00000    2019.00000
+                  odometer        82  165539.79268  72003.62618    13574263  6330.00000  276999.00000
+
+
+                                        Pearson Correlation Coefficients, N = 82
+                                              Prob > |r| under H0: Rho=0
+
+                                                    price          year      odometer
+
+                                   price          1.00000       0.74858      -0.76243
+                                                                 <.0001        <.0001
+
+                                   year           0.74858       1.00000      -0.92044
+                                                   <.0001                      <.0001
+
+                                   odometer      -0.76243      -0.92044       1.00000
+                                                   <.0001        <.0001
+                                                 Distribution Analysis             07:29 Sunday, December 27, 2026     6
+
+                                                 The CONTENTS Procedure
+
+                         Data Set Name        WORK.CARS              Observations          82
+                         Member Type          DATA                   Variables             11
+                         Engine               PARQUET                Indexes               0
+                         Created              12/27/2026 07:29:33    Observation Length    344
+                         Last Modified        12/27/2026 07:29:33    Deleted Observations  0
+                         Protection                                  Compressed            NO
+                         Data Set Type                               Sorted                NO
+                         Label
+                         Encoding             utf-8  Unicode (UTF-8)
+
+
+                                           Engine/Host Dependent Information
+
+Data Set Page Size  32768
+Max Obs per Page    95
+Filename            /tmp/work/r_f13b44b191a74652b450362b8502f61c/work/e42785ea-d818-4bfd-92ce-5341c8b25014/cars.parquet
+Release Created     1.5.149
+Host Created        LINUX
+Inode Number        3704762
+Access Permission   rw-r--r--
+File Size (bytes)   8859
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                            #    Variable        Type    Len
+
+                                            3    condition       Char     40
+                                            4    cylinders       Char     40
+                                            9    drive           Char     40
+                                            5    fuel            Char     40
+                                            6    odometer        Num       8
+                                           11    paint_color     Char     40
+                                            1    price           Num       8
+                                            7    title_status    Char     40
+                                            8    transmission    Char     40
+                                           10    type            Char     40
+                                            2    year            Num       8
+
+                                                     Top 10 Records                07:29 Sunday, December 27, 2026     7
+
+                                                                    title_                                    paint_
+   Obs   price   year   condition    cylinders    fuel   odometer   status    transmission   drive   type     color
+
+     1    9790   2005   fair        8 cylinders   hyb     161608    clean      manual         rwd    sedan    red
+     2     600   2001   salvage     4 cylinders   gas     203780    salvage    other          4wd    pickup   white
+     3   11659   2002   new         4 cylinders   gas     184655    clean      automatic      fwd    coupe    black
+     4   13495   2012   salvage     8 cylinders   gas      66901    salvage    automatic      fwd    sedan    red
+     5    7464   2006   good        6 cylinders   gas     160397    clean      manual         rwd    coupe    silver
+     6   26611   2018   excellent   8 cylinders   hyb      17469    rebuilt    automatic      fwd    SUV      blue
+     7    1400   2008   salvage     4 cylinders   oth     133789    clean      manual         rwd    truck    red
+     8   15530   2004   new         3 cylinders   ele     172806    clean      automatic      fwd    truck    black
+     9    9810   2014   salvage     3 cylinders   gas     165540    lien       automatic      fwd    coupe    blue
+    10     600   1997   fair        3 cylinders   gas     243135    rebuilt    manual         rwd    coupe    silver
+
+                                                     Top 10 Records                07:29 Sunday, December 27, 2026     8
+
+                                                   The FREQ Procedure
+
+                                                                   Cumulative    Cumulative
+                             condition    Frequency     Percent     Frequency      Percent
+                             --------------------------------------------------------------
+                             excellent          12       14.63            12        14.63
+                             fair               20       24.39            32        39.02
+                             good               10       12.20            42        51.22
+                             like new           12       14.63            54        65.85
+                             new                11       13.41            65        79.27
+                             salvage            17       20.73            82       100.00
+
+                                                                    Cumulative    Cumulative
+                            cylinders      Frequency     Percent     Frequency      Percent
+                            ----------------------------------------------------------------
+                            3 cylinders          14       17.07            14        17.07
+                            4 cylinders          20       24.39            34        41.46
+                            5 cylinders          11       13.41            45        54.88
+                            6 cylinders          15       18.29            60        73.17
+                            8 cylinders          22       26.83            82       100.00
+                                                     Top 10 Records                07:29 Sunday, December 27, 2026     9
+
+                                                   The FREQ Procedure
+
+                                                                  Cumulative    Cumulative
+                             fuel        Frequency     Percent     Frequency      Percent
+                             -------------------------------------------------------------
+                             diesel            14       17.07            14        17.07
+                             electric           7        8.54            21        25.61
+                             gas               39       47.56            60        73.17
+                             hybrid             9       10.98            69        84.15
+                             others            13       15.85            82       100.00
+                                              Impact of Condition Variable         07:29 Sunday, December 27, 2026    10
+
+Output Added:
+-------------
+Name:       OverallANOVA
+Label:      Analysis of Variance for price
+Path:       Anova.OverallANOVA
+-------------
+Output Added:
+-------------
+Name:       ModelANOVA
+Label:      ANOVA for Model Terms for price
+Path:       Anova.ModelANOVA
+-------------
+
+                                               Dependent Variable: price
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    Model                    5 1955356710.1083  391071342.0217      10.78     <.0001
+                    Error                   76 2758262960.9161   36292933.6963
+                    Corrected Total         81 4713619671.0244
+
+
+                                              Impact of Cylinder  Variable         07:29 Sunday, December 27, 2026    11
+
+
+                                               Dependent Variable: price
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    Model                    4  196121682.8768   49030420.7192       0.84     0.5067
+                    Error                   77 4517497988.1476   58668805.0409
+                    Corrected Total         81 4713619671.0244
+
+
+                                               Impact of Paint  Variable           07:29 Sunday, December 27, 2026    12
+
+
+                                               Dependent Variable: price
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    Model                    5  105602124.6744   21120424.9349       0.35     0.8818
+                    Error                   76 4608017546.3500   60631809.8204
+                    Corrected Total         81 4713619671.0244
+
+
+                                                Impact of year  Variable           07:29 Sunday, December 27, 2026    13
+
+
+                                               Dependent Variable: price
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    Model                   22 3512637416.2506  159665337.1023       7.84     <.0001
+                    Error                   59 1200982254.7738   20355631.4368
+                    Corrected Total         81 4713619671.0244
+
+
+                                            Impact of transmission  Variable       07:29 Sunday, December 27, 2026    14
+
+
+                                               Dependent Variable: price
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    Model                    2  326705405.7161  163352702.8580       2.94     0.0586
+                    Error                   79 4386914265.3083   55530560.3204
+                    Corrected Total         81 4713619671.0244
+
+
+                                                Impact of type  Variable           07:29 Sunday, December 27, 2026    15
+
+
+                                               Dependent Variable: price
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    Model                    5  154265987.7679   30853197.5536       0.51     0.7647
+                    Error                   76 4559353683.2564   59991495.8323
+                    Corrected Total         81 4713619671.0244
+
+
+                                               Impact of drive  Variable           07:29 Sunday, December 27, 2026    16
+
+
+                                               Dependent Variable: price
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    Model                    2  424385910.7712  212192955.3856       3.91     0.0241
+                    Error                   79 4289233760.2531   54294098.2311
+                    Corrected Total         81 4713619671.0244
+
+
+                                            Impact of title_status Variable        07:29 Sunday, December 27, 2026    17
+
+
+                                               Dependent Variable: price
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    Model                    3  172785323.0615   57595107.6872       0.99     0.4023
+                    Error                   78 4540834347.9629   58215824.9739
+                    Corrected Total         81 4713619671.0244
+
+

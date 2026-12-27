@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_data_cleaning",
+  "source_file": "CraiglistVehicles_Code.sas",
+  "source_blob_sha": "4e66692dd8ca0296ca3be0f4badd7ebf4862b86b",
+  "source_commit": "ef5d143b7a0478a1cee0256b618bee99fa7d5cae",
+  "notes": "Cleaning, imputation and recoding steps (lines 36-209); mock 95-row stand-in for vehicles.csv replaces PROC IMPORT/LIBNAME, analysis code unchanged"
+}

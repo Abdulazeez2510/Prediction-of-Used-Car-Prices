@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_anova_categorical",
+  "source_file": "CraiglistVehicles_Code.sas",
+  "source_blob_sha": "4e66692dd8ca0296ca3be0f4badd7ebf4862b86b",
+  "source_commit": "ef5d143b7a0478a1cee0256b618bee99fa7d5cae",
+  "notes": "Cleaning steps then the eight one-way PROC ANOVA runs (lines 285-341); mock data replaces vehicles.csv"
+}

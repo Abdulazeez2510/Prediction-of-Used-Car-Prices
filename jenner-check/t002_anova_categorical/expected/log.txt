@@ -1,0 +1,440 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* Mock stand-in for the Kaggle vehicles.csv the original script reads (95 rows, same columns) */
+5          data cars;
+6          infile datalines dsd truncover;
+7          length id 8 url $40 region $40 region_url $40 price 8 year 8 manufacturer $40 model $40 condition $40 cylinders $40 fuel $40 odometer 8 title_status $40 transmission $40 vin $40 drive $40 size $40 type $40 paint_color $40 image_url $40 description $40 county $40 state $40 lat $40 long $40;
+8          input id url region region_url price year manufacturer model condition cylinders fuel odometer title_status transmission vin drive size type paint_color image_url description county state lat long;
+9          datalines;
+105        ;
+106        run;
+
+NOTE: The data set WORK.CARS has 95 observations and 25 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+107
+108        /* Dropping Irrelevant Columns */
+109        data cars;
+110        set cars;
+111        drop url image_url region_url county lat long state region id description model size vin manufacturer ; /*title_status*/
+112        run;
+
+NOTE: There were 95 observations read from the data set WORK.CARS.
+NOTE: The data set WORK.CARS has 95 observations and 11 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+113
+114        ods graphics / imagemap=on;
+NOTE: ODS Graphics is ON (format=SVG).
+115
+116        proc univariate data=cars normal noprint;
+117        	var price year odometer;
+118        	histogram price year odometer / normal kernel;
+119        	inset n mean std / position = ne;
+120        	title "Distribution Analysis";
+121        run;
+NOTE: There were 95 observations read from the data set WORK.CARS.
+NOTE: PROCEDURE UNIVARIATE used (Total process time):
+      real time           0.16 seconds
+      cpu time            0.16 seconds
+      
+
+122
+123        /* Removing outliers for Price, Odometer and Year*/
+124
+125        data cars;
+126        set cars;
+127        if price <500 then delete;
+128        if price> 100000 then delete;
+129        if odometer > 300000 then delete;
+130        if year < 1960 then delete;
+131        if year > 2020 then delete;
+132        run;
+
+NOTE: There were 95 observations read from the data set WORK.CARS.
+NOTE: The data set WORK.CARS has 91 observations and 11 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+133
+134
+135        /* Identify Missing Records */
+136        proc format;
+137        value $missfmt ' ' = 'Empty Records' other = 'Non Empty Records';
+138        value missfmt . = 'Empty Records' other = 'Non Empty Records';
+139        run;
+NOTE: Format $MISSFMT has been output.
+NOTE: Format MISSFMT has been output.
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+140
+141        proc freq data=cars;
+142        format _CHAR_ $missfmt.;
+143        tables _CHAR_ / missing missprint nocum;
+144        format _NUMERIC_ missfmt.;
+145        tables _NUMERIC_ / missing missprint nocum;
+146        run;
+NOTE: There were 91 observations read from the data set WORK.CARS.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+147
+148        /* Dropping records */
+149
+150        data cars;
+151        set cars;
+152        if condition=' ' then delete;
+153        if cylinders=' ' then delete;
+154        if paint_color=' ' then delete;
+155        run;
+
+NOTE: There were 91 observations read from the data set WORK.CARS.
+NOTE: The data set WORK.CARS has 82 observations and 11 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+156
+157        /*Checking for empty records after dropping records*/
+158
+159        proc freq data=cars;
+160        format _CHAR_ $missfmt.;
+161        tables _CHAR_ / missing missprint nocum;
+162        format _NUMERIC_ missfmt.;
+163        tables _NUMERIC_ / missing missprint nocum;
+164        run;
+NOTE: There were 82 observations read from the data set WORK.CARS.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+165
+166
+167        /*Imputing Values*/
+168        proc stdize data=cars out=cars
+169              oprefix=Orig_         /* prefix for original variables */
+170              reponly               /* only replace; do not standardize */
+171              method=MEAN;          /* or MEDIAN, MINIMUM, MIDRANGE, etc. */
+172           var odometer;              /* you can list multiple variables to impute */
+173        run;
+NOTE: The data set WORK.CARS has 82 observations and 12 variables.
+NOTE: PROCEDURE STDIZE used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+174
+175        data cars;
+176        set cars;
+177        odometer = round(odometer);
+178        drop Orig_odometer;
+179        run;
+
+NOTE: There were 82 observations read from the data set WORK.CARS.
+NOTE: The data set WORK.CARS has 82 observations and 11 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+180
+181        /* To determine mode values*/
+182
+183        proc freq data=cars;
+184        tables drive fuel transmission type/missing;
+185        run;
+NOTE: There were 82 observations read from the data set WORK.CARS.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+186
+187        /*  fuel - gas
+188        	type - sedan
+189        	transmission - automatic
+190        	drive - 4wd
+191        */
+192
+193        /* Imputing Categorical Variables */
+194
+195        data cars;
+196        set cars;
+197        if fuel=' ' then fuel = 'gas';
+198        if type=' ' then type = 'sedan';
+199        if transmission=' ' then transmission = 'automatic';
+200        if drive=' ' then drive = '4wd';
+201        run;
+
+NOTE: There were 82 observations read from the data set WORK.CARS.
+NOTE: The data set WORK.CARS has 82 observations and 11 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+202
+203
+204        proc corr data=cars;
+205        run;
+NOTE: PROCEDURE CORR used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+206
+207        proc contents data=cars;
+208        run;
+NOTE: PROCEDURE CONTENTS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+209
+210
+211        /* View Top 10 Records */
+212
+213        proc print data=cars (obs=10);
+214        title 'Top 10 Records';
+215        run;
+
+NOTE: There were 10 observations read from the data set WORK.CARS.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+216
+217
+218        proc freq data=cars;
+219        tables condition cylinders;
+220        run;
+NOTE: There were 82 observations read from the data set WORK.CARS.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+221
+222        /* Assigning Labels to Ordinal Variables */
+223
+224        data cars;
+225        set cars;
+226        if condition='salvage' then condition = 1;
+227        if condition='fair' then condition = 2;
+228        if condition='good' then condition = 3;
+229        if condition='excellent' then condition = 4;
+230        if condition='like new' then condition = 5;
+231        if condition='new' then condition = 6;
+232        condition_new = input(condition, best.);
+233        drop condition;
+234        rename condition_new= condition;
+235        if cylinders='3 cylinders' then cylinders = 1;
+236        if cylinders='4 cylinders' then cylinders = 2;
+237        if cylinders='5 cylinders' then cylinders = 3;
+238        if cylinders='6 cylinders' then cylinders = 4;
+239        if cylinders='8 cylinders' then cylinders = 5;
+240        if cylinders='10 cylinder' then cylinders = 6;
+241        if cylinders='12 cylinder' then cylinders = 7;
+242        if cylinders='other' then cylinders = 8;
+243        cylinders_new = input(cylinders, best.);
+244        drop cylinders;
+245        rename cylinders_new= cylinders;
+246        run;
+NOTE: Numeric values have been converted to character values at the places given by: (Line):(Column).
+      226:41   227:38   228:38   229:43   230:42   231:37   235:45   236:45   237:45   238:45   239:45   240:45   241:45   242:39
+
+NOTE: There were 82 observations read from the data set WORK.CARS.
+NOTE: The data set WORK.CARS has 82 observations and 11 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+247
+248
+249        /* Formatting fuel type names*/
+250
+251        proc sql;
+252        alter table cars
+253          modify fuel char(10) format=$10.;
+NOTE: Table cars altered.
+254        quit;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.01 seconds
+      
+
+255
+256        data cars;
+257        set cars;
+258        if fuel='die' then fuel = 'diesel';
+259        if fuel='ele' then fuel = 'electric';
+260        if fuel='hyb' then fuel = 'hybrid';
+261        if fuel='oth' then fuel = 'others';
+262        run;
+
+NOTE: There were 82 observations read from the data set WORK.CARS.
+NOTE: The data set WORK.CARS has 82 observations and 11 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+263
+264        proc freq data=cars;
+265        tables fuel;
+266        run;
+NOTE: There were 82 observations read from the data set WORK.CARS.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+267
+268
+269
+270        /* Transforming price and creating Age Variable */
+271        data cars;
+272        set cars;
+273        logPrice = log(price);
+274        logPrice = round(logPrice,.01);
+275        age = 2020-year;
+276        run;
+
+NOTE: There were 82 observations read from the data set WORK.CARS.
+NOTE: The data set WORK.CARS has 82 observations and 13 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+277        /*Checking impact of Categorical Predictors */
+278        ods html;
+NOTE: ODS HTML: no FILE=/BODY= given; defaulting output to sashtml.htm.
+NOTE: ODS HTML: Destination opened (file=sashtml.htm).
+279        ods graphics on;
+NOTE: ODS Graphics is ON (format=SVG).
+280        ODS Trace On/Listing;
+281        proc Anova Data = cars;
+282        Class condition;
+283        Model price = condition;
+284        ODS Select OverallANOVA;
+285        title "Impact of Condition Variable";
+286        Quit;
+Output Added:
+-------------
+Name:       OverallANOVA
+Label:      Analysis of Variance for price
+Path:       Anova.OverallANOVA
+-------------
+Output Added:
+-------------
+Name:       ModelANOVA
+Label:      ANOVA for Model Terms for price
+Path:       Anova.ModelANOVA
+-------------
+NOTE: PROCEDURE ANOVA used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+287        ODS Trace Off;
+288        proc Anova Data = cars;
+289        Class  cylinders ;
+290        Model price = cylinders;
+291        ODS Select OverallANOVA;
+292        title "Impact of Cylinder  Variable";
+293        Quit;
+NOTE: PROCEDURE ANOVA used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+294        ODS Trace Off;
+295        proc Anova Data = cars;
+296        Class  paint_color ;
+297        Model price = paint_color;
+298        ODS Select OverallANOVA;
+299        title "Impact of Paint  Variable";
+300        Quit;
+NOTE: PROCEDURE ANOVA used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+301        proc Anova Data = cars;
+302        Class  year ;
+303        Model price = year;
+304        ODS Select OverallANOVA;
+305        title "Impact of year  Variable";
+306        Quit;
+NOTE: PROCEDURE ANOVA used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+307        proc Anova Data = cars;
+308        Class  transmission ;
+309        Model price = transmission;
+310        ODS Select OverallANOVA;
+311        title "Impact of transmission  Variable";
+312        Quit;
+NOTE: PROCEDURE ANOVA used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+313        proc Anova Data = cars;
+314        Class  type ;
+315        Model price = type;
+316        ODS Select OverallANOVA;
+317        title "Impact of type  Variable";
+318        Quit;
+NOTE: PROCEDURE ANOVA used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+319        proc Anova Data = cars;
+320        Class  drive ;
+321        Model price = drive;
+322        ODS Select OverallANOVA;
+323        title "Impact of drive  Variable";
+324        Quit;
+NOTE: PROCEDURE ANOVA used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+325
+326        proc Anova Data = cars;
+327        Class  title_status ;
+328        Model price = title_status;
+329        ODS Select OverallANOVA;
+330        title "Impact of title_status Variable";
+331        Quit;
+NOTE: PROCEDURE ANOVA used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+332
+333

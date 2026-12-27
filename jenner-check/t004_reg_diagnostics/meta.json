@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_reg_diagnostics",
+  "source_file": "CraiglistVehicles_Code.sas",
+  "source_blob_sha": "4e66692dd8ca0296ca3be0f4badd7ebf4862b86b",
+  "source_commit": "ef5d143b7a0478a1cee0256b618bee99fa7d5cae",
+  "notes": "GLMSELECT design matrix, train/validate/test split, PROC REG with VIF, SPEC and DW (lines 395-469); mock data replaces vehicles.csv"
+}
